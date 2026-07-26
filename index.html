@@ -91,23 +91,44 @@
       <div class="container">
         <p class="section__eyebrow">Realizacje</p>
         <h2 class="section__title">Sauny i domy mobilne</h2>
-        <p class="section__subtitle">Przykładowe zdjęcia poglądowe — zostaną zastąpione fotografiami naszych realizacji.</p>
+        <p class="section__subtitle">Zobacz wybrane realizacje saun O2. Kliknij zdjęcie, aby powiększyć.</p>
 
         <div class="gallery__grid">
           <figure class="gallery__item gallery__item--big">
-            <img src="https://picsum.photos/id/1015/1200/800" alt="Sauna z widokiem na naturę" loading="lazy">
+            <img src="assets/gallery/sauna-01.jpg" alt="Sauna zewnętrzna z drewnianą elewacją" loading="lazy" tabindex="0" role="button" aria-label="Powiększ zdjęcie">
           </figure>
           <figure class="gallery__item">
-            <img src="https://picsum.photos/id/1016/800/800" alt="Wnętrze sauny drewnianej" loading="lazy">
+            <img src="assets/gallery/sauna-02.jpg" alt="Sauna nocą z podświetleniem" loading="lazy" tabindex="0" role="button" aria-label="Powiększ zdjęcie">
           </figure>
           <figure class="gallery__item">
-            <img src="https://picsum.photos/id/1043/800/800" alt="Dom mobilny w otoczeniu lasu" loading="lazy">
+            <img src="assets/gallery/sauna-03.jpg" alt="Sauna zimą w ogrodzie" loading="lazy" tabindex="0" role="button" aria-label="Powiększ zdjęcie">
           </figure>
           <figure class="gallery__item">
-            <img src="https://picsum.photos/id/1039/800/800" alt="Sauna nad jeziorem" loading="lazy">
+            <img src="assets/gallery/sauna-04.jpg" alt="Wnętrze sauny z piecem i akcesoriami" loading="lazy" tabindex="0" role="button" aria-label="Powiększ zdjęcie">
           </figure>
           <figure class="gallery__item">
-            <img src="https://picsum.photos/id/1048/800/800" alt="Wnętrze domu mobilnego" loading="lazy">
+            <img src="assets/gallery/sauna-05.jpg" alt="Wnętrze sauny z drewnianymi ławami" loading="lazy" tabindex="0" role="button" aria-label="Powiększ zdjęcie">
+          </figure>
+          <figure class="gallery__item">
+            <img src="assets/gallery/sauna-06.jpg" alt="Sauna z otwartymi drzwiami" loading="lazy" tabindex="0" role="button" aria-label="Powiększ zdjęcie">
+          </figure>
+          <figure class="gallery__item">
+            <img src="assets/gallery/sauna-07.jpg" alt="Wnętrze sauny z drewnianymi ławami pod skosem" loading="lazy" tabindex="0" role="button" aria-label="Powiększ zdjęcie">
+          </figure>
+          <figure class="gallery__item">
+            <img src="assets/gallery/sauna-08.jpg" alt="Sauna zewnętrzna w pochmurny dzień" loading="lazy" tabindex="0" role="button" aria-label="Powiększ zdjęcie">
+          </figure>
+          <figure class="gallery__item">
+            <img src="assets/gallery/sauna-09.jpg" alt="Sauna z jasną elewacją drewnianą" loading="lazy" tabindex="0" role="button" aria-label="Powiększ zdjęcie">
+          </figure>
+          <figure class="gallery__item">
+            <img src="assets/gallery/sauna-10.jpg" alt="Wnętrze sauny z półkami przy otwartych drzwiach" loading="lazy" tabindex="0" role="button" aria-label="Powiększ zdjęcie">
+          </figure>
+          <figure class="gallery__item">
+            <img src="assets/gallery/sauna-11.jpg" alt="Sauna z ciemną minimalistyczną elewacją" loading="lazy" tabindex="0" role="button" aria-label="Powiększ zdjęcie">
+          </figure>
+          <figure class="gallery__item">
+            <img src="assets/gallery/sauna-12.jpg" alt="Wnętrze sauny z piecem i kamieniami" loading="lazy" tabindex="0" role="button" aria-label="Powiększ zdjęcie">
           </figure>
         </div>
       </div>
@@ -120,28 +141,19 @@
           <h2 class="section__title section__title--light">Porozmawiajmy o Twoim projekcie</h2>
           <p class="contact__text">
             Zbuduj z nami saunę lub dom mobilny skrojony na miarę Twoich potrzeb.
-            Napisz, zadzwoń lub odwiedź nas w social mediach.
+            Napisz do nas lub odwiedź nas w social mediach.
           </p>
 
           <ul class="contact__list">
-            <li>
-              <span class="contact__label">E-mail</span>
-              <a href="mailto:kontakt@o2sauna.pl">kontakt@o2sauna.pl</a>
-            </li>
-            <li>
-              <span class="contact__label">Telefon</span>
-              <a href="tel:+48000000000">+48 000 000 000</a>
-            </li>
             <li>
               <span class="contact__label">Instagram</span>
               <a href="https://instagram.com/o2_sauna" target="_blank" rel="noopener">@o2_sauna</a>
             </li>
             <li>
               <span class="contact__label">Lokalizacja</span>
-              <span>Polska</span>
+              <span>Słupca</span>
             </li>
           </ul>
-          <p class="contact__note">* dane kontaktowe przykładowe — do uzupełnienia</p>
         </div>
 
         <div class="contact__qr">
@@ -159,6 +171,11 @@
       <span>&copy; <span id="year"></span> O2 Sauna. Wszelkie prawa zastrzeżone.</span>
     </div>
   </footer>
+
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox__close" id="lightboxClose" aria-label="Zamknij powiększenie">&times;</button>
+    <img class="lightbox__img" id="lightboxImg" src="" alt="">
+  </div>
 
   <script src="js/script.js"></script>
 </body>
