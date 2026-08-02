@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Realizacje — O2 Sauna</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container navbar__inner">
+      <a href="index.html#top" class="navbar__brand">
+        <span class="navbar__logo">O<sub>2</sub></span>
+        <span class="navbar__name">SAUNA</span>
+      </a>
+
+      <nav class="navbar__nav" id="navMenu">
+        <a href="index.html#about" class="navbar__link">O nas</a>
+        <a href="realizacje.html" class="navbar__link">Realizacje</a>
+        <a href="index.html#contact" class="navbar__link">Kontakt</a>
+      </nav>
+
+      <button class="navbar__toggle" id="navToggle" aria-label="Otwórz menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <section class="gallery" id="gallery">
+      <div class="container">
+        <p class="section__eyebrow">Realizacje</p>
+        <h2 class="section__title">Sauny i domy mobilne</h2>
+        <p class="section__subtitle">Wkrótce pojawią się tu zdjęcia naszych realizacji.</p>
+
+        <div class="gallery__grid">
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span class="footer__brand">O<sub>2</sub> SAUNA</span>
+      <span>&copy; <span id="year"></span> O2 Sauna. Wszelkie prawa zastrzeżone.</span>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox__close" id="lightboxClose" aria-label="Zamknij powiększenie">&times;</button>
+    <img class="lightbox__img" id="lightboxImg" src="" alt="">
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
